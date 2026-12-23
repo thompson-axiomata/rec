@@ -1,3 +1,21 @@
+## RealEstateCore · Independent study guide
+
+[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#rec-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/rec/) · [Publisher resource](https://www.realestatecore.io/)
+
+Connect buildings, spaces and installed devices to describe a property portfolio.
+
+```mermaid
+flowchart LR
+    A["Building"] -->|"contains"| B["Room"]
+    B -->|"hosts"| C["Device"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [RealEstateCore/rec](https://github.com/RealEstateCore/rec) at [`10b9088b26`](https://github.com/RealEstateCore/rec/commit/10b9088b26d6c94212f30fbff88e5cac1f25bc1e). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 ![RealEstateCore](https://avatars0.githubusercontent.com/u/37044986?s=200&v=4)
 
 # RealEstateCore - for and by property owners
