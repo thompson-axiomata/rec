@@ -1,6 +1,8 @@
 ## RealEstateCore · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#rec-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/rec/) · [Publisher resource](https://www.realestatecore.io/)
+[Explore RealEstateCore in WebVOWL](https://webvowl.thompsonaxiomata.com/#rec-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#rec-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/rec/) · [Publisher resource](https://www.realestatecore.io/)
+
+4.2.0 · 2026-11-19 · RealEstateCore Consortium. RealEstateCore RDF and SHACL module. External imports and DTDL are outside this view. [Publisher source](https://raw.githubusercontent.com/RealEstateCore/rec/v4.2.0/Source/SHACL/RealEstateCore/rec.ttl)
 
 Connect buildings, spaces and installed devices to describe a property portfolio.
 
