@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [RealEstateCore/rec](https://github.com/RealEstateCore/rec) at [`10b9088b26`](https://github.com/RealEstateCore/rec/commit/10b9088b26d6c94212f30fbff88e5cac1f25bc1e). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [RealEstateCore/rec](https://github.com/RealEstateCore/rec) at [`10b9088b26`](https://github.com/RealEstateCore/rec/commit/10b9088b26d6c94212f30fbff88e5cac1f25bc1e). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
