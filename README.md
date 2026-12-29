@@ -4,6 +4,16 @@
 
 4.2.0 · 2026-11-19 · RealEstateCore Consortium. RealEstateCore RDF and SHACL module. External imports and DTDL are outside this view. [Publisher source](https://raw.githubusercontent.com/RealEstateCore/rec/v4.2.0/Source/SHACL/RealEstateCore/rec.ttl)
 
+<p align="center"><a href="https://thompson-axiomata.github.io/rec/"><img src="https://raw.githubusercontent.com/thompson-axiomata/rec/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of RealEstateCore, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/rec/) · 265 classes, 101 properties |
+| **Persistent IRI** | <https://w3id.org/rec> ([W3ID](https://w3id.org/)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/rec> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/rec/> |
+| **License** | [BSD-3-Clause (repository)](https://github.com/RealEstateCore/rec) |
+
 Connect buildings, spaces and installed devices to describe a property portfolio.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [RealEstateCore/rec](https://github.com/RealEstateCore/rec) at [`10b9088b26`](https://github.com/RealEstateCore/rec/commit/10b9088b26d6c94212f30fbff88e5cac1f25bc1e). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/rec/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=rec">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=rec">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=rec">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=rec">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=rec">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=rec">Book a call</a></p>
 
 ---
 
