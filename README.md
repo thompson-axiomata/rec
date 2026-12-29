@@ -1,8 +1,12 @@
-## RealEstateCore · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> RealEstateCore · Independent study guide
 
 [Explore RealEstateCore in WebVOWL](https://webvowl.thompsonaxiomata.com/#rec-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#rec-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/rec/) · [Publisher resource](https://www.realestatecore.io/)
 
 4.2.0 · 2026-11-19 · RealEstateCore Consortium. RealEstateCore RDF and SHACL module. External imports and DTDL are outside this view. [Publisher source](https://raw.githubusercontent.com/RealEstateCore/rec/v4.2.0/Source/SHACL/RealEstateCore/rec.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="RealEstateCore (REC) architecture: places, things and people, activity and records"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/rec/"><img src="https://raw.githubusercontent.com/thompson-axiomata/rec/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of RealEstateCore, 32 of its best-connected classes"></a></p>
 
